@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personalized To-Do List</title>
+ 
+</head>
+<body>
+    <header>
+        <h1>Assignment / project JS</h1>
+        <nav>
+            <ul>
+   
+   <li><a href="index.html">Project</a></li>
+   <li>
+   <a href="chapter.html">Chapters</a>
+   <!-- Dropdown menu will appear on hover -->
+   <ul class="dropdown">
+       <li><a href="chapter7.html">Chapter 7</a></li>
+       <li><a href="chapter8.html">Chapter 8</a></li>
+   </ul>
+</li>
+<li><a href="about us .html">about us</a></li>
+            </ul>
+        </nav>
+    </header>
+  <div class="container">
+    <h1>Personalized To-Do List</h1>
+    <div class="input-section">
+      <input id="input-box" type="text" placeholder="Enter your task" />
+      <input id="due-date" type="date" />
+      <select id="priority">
+        <option value="" disabled selected>Select Priority</option>
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button onclick="addTask()">Add Task</button>
+    </div>
+    <div id="task-list">
+      <ul id="list-container"></ul>
+    </div>
+    <button id="save-file-btn">Save</button>
+  </div>
+  <footer>
+    &copy;this project belongs to Mohamed Abdi
+  </footer>
+  <script src="../JS/main.js"></script>
+</body>
+</html>

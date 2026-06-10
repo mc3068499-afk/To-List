@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events Examples</title>
+    <style>
+        .example {
+            margin: 20px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            display: none; /* Hide examples initially */
+        }
+
+        button {
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Assignment / Project JS</h1>
+        <nav>
+            <ul>
+   
+   <li><a href="index.html">Project</a></li>
+   <li>
+   <a href="chapter.html">Chapters</a>
+   <!-- Dropdown menu will appear on hover -->
+   <ul class="dropdown">
+       <li><a href="chapter7.html">Chapter 7</a></li>
+       <li><a href="chapter8.html">Chapter 8</a></li>
+   </ul>
+</li>
+<li><a href="about us .html">about us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>JavaScript Events Examples</h1>
+
+        <button id="click-event-button">1.Click Event</button>
+        <p class="mouse-output" id="click-output"></p>
+
+        <button id="dblclick-event-button">2.Double Click Event</button>
+        <p class="mouse-output" id="dblclick-output"></p>
+
+        <button id="mouseover-event-button">3.Mouse Over Event</button>
+        <p class="mouse-output" id="mouseover-output"></p>
+
+        <button id="mouseout-event-button">4.Mouse Out Event</button>
+        <p class="mouse-output" id="mouseout-output"></p>
+
+        <button id="keyboard-event-button">5.Keyboard Event</button>
+        <input type="text" class="key-input" placeholder="Type something...">
+        <p class="key-output"></p>
+
+        <button id="form-event-button">6.Form Submit Event</button>
+        <form class="form-example" style="display: none;">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <button type="submit">Submit</button>
+        </form>
+        <p class="form-output"></p>
+
+        <button id="delegation-event-button">7.Event Delegation</button>
+        <ul class="delegation-list" style="display: none;">
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+        <p class="delegation-output"></p>
+    </main>
+    <footer>
+        &copy;this project belongs to Mohamed Abdi
+    </footer>
+
+    <script src="../JS/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do list</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Assignment / project JS</h1>
+    <nav>
+    <ul>
+   
+   <li><a href="index.html">Project</a></li>
+   
+   <li>
+   <a href="chapter.html">Chapters</a>
+   <!-- Dropdown menu will appear on hover -->
+   <ul class="dropdown">
+       <li><a href="chapter7.html">Chapter 7</a></li>
+       <li><a href="chapter8.html">Chapter 8</a></li>
+    </ul>
+   </li>
+   <li><a href="about us .html">about us</a></li>
+    </ul>
+    </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Chapter 1 -->
+  <section class="chapter">
+  <button onclick="toggleChapter('chapter1')">Chapter 1</button>
+  <div id="chapter1" style="display: none;">
+               <ul>
+    <li><button class="muuse" onclick="helloworld()">Hello</button></li>
+                </ul>
+                
+     <p id="output"></p>
+                
+              
+            </div>
+        </section>
+
+        <!-- Chapter 2 -->
+<section class="chapter"> 
+<button onclick="toggleChapter('chapter2')">Chapter 2</button>
+  <div id="chapter2" style="display: none;">
+<button class="muuse" onclick="operator()">1.operator</button>
+   <p id="chapter2"></p>
+<button class="muuse" onclick="Operators()">2.Arithmetic Operators</button>
+   <p id="output27"></p>
+<button class="muuse" onclick="Assignment()">3.other Operators</button>
+   <p id="output28"></p>
+<button class="muuse" onclick="operatorExample()">4.String Concatenation </button>
+   <p id="output50"></p>
+<button class="muuse" onclick="stringMultiplication()">5.String Multiplication</button>
+   <p id="output52"></p>
+<button class="muuse" onclick="postDecrement()">6.Postfix Example</button>
+   <p id="output53"></p>
+<button class="muuse" onclick="preDecrement()">7.Prefix Example</button>
+   <p id="output54"></p>
+<button class="muuse" onclick="additionAssignment()">8.Addition Assignment</button>
+   <p id="output55"></p>
+<button class="muuse" onclick="logicalAnd()">9.Logical AND</button>
+   <p id="output56"></p>
+<button class="muuse" onclick="logicalOr()">10.Logical OR</button>
+   <p id="output57"></p>
+<button class="muuse" onclick="logicalNot()">11.Logical NOT</button>
+   <p id="output58"></p>
+   <button class="muuse" onclick="showBooleanValues()">12. Boolean Values</button>
+<div id="output05"></div>
+<button class="muuse" onclick="showUndefinedVar()">13. Undefined Variable</button>
+<div id="output06"></div>
+
+
+   
+   
+   
+</div>
+ </section>
+
+
+
+        <!-- Chapter 3 -->
+<section class="chapter">
+<button onclick="toggleChapter('chapter3')">Chapter 3</button>
+<div id="chapter3" style="display: none;">
+ <button class="muuse" onclick="ifstatement()">1.If else Condition</button>
+ <p id="output3"></p>
+  <button class="muuse" onclick="forloop()">2.forloop</button>
+ <p id="output4"></p>
+ <button class="muuse" onclick="whileloop()">3.whileloop</button>
+ <p id="output5"></p>
+ <button class="muuse" onclick="variableswaping()">4.variable Swaping</button>
+ <p id="output20"></p>
+ <button class="muuse" onclick="ternayOPertor()">5.ternay OPertor</button>
+ <p id="output21"></p>
+ <button class="muuse" onclick="SWitch()">6.switch</button>
+ <p id="output31"></p>
+ <button class="muuse" onclick="breakForLoop()">7.For loop with break</button>
+    <p id="output42"></p> 
+<button class="muuse" onclick="continueForLoop()">8.For loop with continue</button> 
+    <p id="output43"></p>
+<button class="muuse" onclick="nestedLoops()">9.Nested Loops</button> 
+    <p id="output44"></p> 
+    <button class="muuse" onclick="multiplicationTable()">10.Multiplication Table</button> 
+    <p id="output45"></p>
+<button class="muuse" onclick="doWhileExample()">11.do-while Loop Example</button> 
+    <p id="output46"></p>
+<button class="muuse" onclick="gradeEvaluation()">12.else if</button> 
+    <p id="output47"></p>
+<button class="muuse" onclick="ageCheck()">13. if statement</button>
+    <p id="output48"></p>
+<button class="muuse" onclick="displayAgeMessage()">14. Display Age Message</button>
+    <p id="output49"></p>
+    <button class="muuse" onclick="swapValues()">15. Swap Values</button>
+    <p id="outputSwap"></p>
+    <button class="muuse" onclick="swapValues()">16. Swap Values using arithmatic</button>
+<div id="output04"></div>
+
+       
+ 
+ 
+            </div>
+        </section>
+        
+        
+ <!-- Chapter 4 -->
+<section class="chapter">
+<button onclick="toggleChapter('chapter4')">Chapter 4</button>
+  <div id="chapter4" style="display: none;">
+ <button class="muuse" onclick="functionhello() ">1. functionhHello</button>
+ <p id="chapter4"></p>
+<button class="muuse" onclick="returnfunction()">2.return Function</button>
+    <div id="output6"></div>
+ <button class="muuse" onclick=" globalVariable()">3.globaLVariable</button>
+    <div id="output7"></div>
+<button class="muuse" onclick=" sayHello()">4.local varaible</button>
+    <div id="output18"></div>
+<button class="muuse" onclick=" arrow()">5.Arrow</button>
+    <div id="output19"></div>
+<button class="muuse" onclick="additionFunction()">7.Addition Function</button>
+    <div id="output61"></div>
+<button class="muuse" onclick="blockScopeExample()">8.Block Scope Example</button>
+    <div id="output62"></div>
+<button class="muuse" onclick="additionWithVar()">9.function parameters</button>
+<div id="output63"></div>
+<button class="muuse" onclick="mainFunction()">10.double arrow function</button>
+<div id="output65"></div>
+<button class="muuse" onclick="AdditIOn()">11.addition arrow function</button>
+<div id="output66"></div>
+<button class="muuse" onclick="executeAfterDelay()">12.Anonymous</button>
+<div id="output67"></div>
+
+
+    
+    
+            </div>
+         </section>
+
+
+
+<!--chapter 5-->
+<!--this chapter has many and many example-->
+<section class="chapter">
+ <button onclick="toggleChapter('chapter5')">Chapter 5</button>
+ <div id="chapter5" style="display: none;">
+    <!--here examples of chapter5-->
+
+    <button class="muuse" onclick="arrayLiteral()">1. Array Literal</button>
+    <div id="output10"></div>
+
+    <!-- Example 2: Empty Array -->
+    <button class="muuse" onclick="emptyArray()">2. Empty Array</button>
+    <div id="output11"></div>
+
+    <!-- Example 3: Array from -->
+    <button class="muuse" onclick="arrayFrom()">3. Array from</button>
+    <div id="output12"></div>
+
+    <!-- Example 4: Array of -->
+    <button class="muuse" onclick="arrayOf()">4. Array of</button>
+    <div id="output13"></div>
+
+    <!-- Example 5: Push -->
+    <button class="muuse" onclick="pUsh()">5. Push</button>
+    <div id="output14"></div>
+
+    <!-- Example 6: Unshift -->
+    <button class="muuse" onclick="uSHift()">6. Unshift</button>
+    <div id="output15"></div>
+
+    <!-- Example 7: Updating Array -->
+    <button class="muuse" onclick="upadating()">7. Updating Array</button>
+    <div id="output16"></div>
+
+    <!-- Example 8: Loops -->
+    <button class="muuse" onclick="loops()">8. Loop Through Array</button>
+    <div id="output17"></div>
+
+    <!-- Example 9: Object Iteration -->
+    <button class="muuse" onclick="Object()">9. Object Iteration</button>
+    <div id="output30"></div>
+
+    <!-- Example 10: Multidimensional Arrays -->
+    <button class="muuse" onclick="tiro()">10. Multidimensional Arrays</button>
+    <div id="output33"></div>
+
+<!-- but this display as a console -->
+<!-- Button for calling object constructor function -->
+<button class="muuse" onclick="usE()">10. Object Constructor</button>
+
+<!-- Button for calling JSON example function -
+<button class="muuse" onclick="json1()">11. JSON</button>
+<p id="68"></p>-->+
+
+<!-- Button for calling Array Constructor function -->
+<button class="muuse" onclick="arrayConstructor()">12. Array Constructor</button>
+<div id="output68"></div>
+
+<!-- Button for calling New Array Constructor function -->
+<button class="muuse" onclick="newArrayConstructor()">13. Array Initializer</button>
+<div id="output69"></div>
+
+<!-- Button for demonstrating Spread Operator in Arrays -->
+<button class="muuse" onclick="spreadOperatorArray()">14. Spread Operator</button>
+<div id="output70"></div>
+
+<!-- Button for removing last element from an array using Pop method -->
+<button class="muuse" onclick="popArrayElement()">15. Pop Method</button>
+<div id="output71"></div>
+
+<!-- Button for removing first element from an array using Shift method -->
+<button class="muuse" onclick="shiftArrayElement()">16. Shift Method</button>
+<div id="output72"></div>
+
+<!-- Button for modifying array using Splice method -->
+<button class="muuse" onclick="spliceArrayElements()">17. Splice Method</button>
+<div id="output73"></div>
+
+<!-- Button for iterating over array elements using forEach method -->
+<button class="muuse" onclick="forEachArrayElement()">18. ForEach Method</button>
+<div id="output74"></div>
+
+<!-- Button for transforming array using Map method -->
+<button class="muuse" onclick="mapArrayElements()">19. Map Method</button>
+<div id="output75"></div>
+
+<!-- Button for filtering array elements using Filter method -->
+<button class="muuse" onclick="filterEvenNumbers()">20. Filter Method</button>
+<div id="output76"></div>
+
+<!-- Button for reducing array elements using Reduce method -->
+<button class="muuse" onclick="reduceArraySum()">21. Reduce Method</button>
+<div id="output77"></div>
+
+<!-- Button for checking if some elements meet a condition using Some method -->
+<button class="muuse" onclick="checkForNegative()">22. Some Method</button>
+<div id="output78"></div>
+
+<!-- Button for checking if all elements meet a condition using Every method -->
+<button class="muuse" onclick="checkAllPositive()">23. Every Method</button>
+<div id="output79"></div>
+
+<!-- Button for looping through a matrix -->
+<button class="muuse" onclick="loopThroughMatrix()">24. Loop Through Matrix</button>
+<div id="output80"></div>
+
+<!-- Button for displaying object information using Object Literal Notation -->
+<button class="muuse" onclick="displayPersonInfo()">25. Object Literal Notation</button>
+<div id="output81"></div>
+
+<!-- Button for demonstrating Class Syntax in JavaScript -->
+<button class="muuse" onclick="mainFunction()">26. Class Syntax</button>
+<div id="output82"></div>
+
+<!-- Button for displaying JSON information -->
+<button class="muuse" onclick="displayJsonInfo()">27. Display JSON Info</button>
+<div id="output83"></div>
+
+<!-- Button for displaying nested JSON data -->
+<button class="muuse" onclick="displayJsonInfo()">28. JSON Nested</button>
+<div id="output84"></div>
+
+<!-- Button for displaying JSON string data -->
+<button class="muuse" onclick="displayJsonString()">29. Display JSON String</button>
+<div id="output85"></div>
+
+<!-- Button for accessing array elements -->
+<button class="muuse" onclick="accessFruits()">30. Access Array Elements</button>
+<p id="outputFruits"></p>
+
+<!-- Button for updating an array -->
+<button class="muuse" onclick="modifyArray()">31. Updating Array</button>
+<p id="output100"></p>
+
+<!-- Button for modifying an object property -->
+<button class="muuse" onclick="modifyPerson()">32. Modify Object</button>
+<p id="output00"></p>
+
+<!-- Button for iterating through an object -->
+<button class="muuse" onclick="modfyPerson()">33. Object Iteration</button>
+<div id="output01"></div>
+
+<!-- Button for displaying object keys and values -->
+<button class="muuse" onclick="displayPerson()">34. Key and Values</button>
+<div id="output02"></div>
+
+<!-- Button for parsing JSON data -->
+<button class="muuse" onclick="parseJSON()">35. Parse JSON</button>
+<div id="output03"></div>
+
+
+
+
+
+
+
+
+
+
+     
+
+
+</div>
+</section>
+
+<!--======================================-->
+<!--======================================-->
+
+
+<!--chapter 6-->
+<section class="chapter">
+    <button onclick="toggleChapter('chapter6')">Chapter 6</button>
+    <div id="chapter6" style="display: none;">
+
+<button class="muuse" onclick=" updateContent()">1.updateContent</button>
+<div id="output22"></div>
+<button class="muuse" onclick="CreateElement()">2.createElenement</button>
+<div id="output23"></div>
+<button class="muuse" onclick="removeElements()">3.removeElements</button>
+
+<p id="paragraph">This is a paragraph.</p>
+  <span id="span">This is a span.</span> 
+<div id="output24"></div>
+<div id="create1"></div>
+
+<button class="muuse" onclick="modifyElements()">4. Modify Elements</button>
+    <div id="output86"></div>
+
+    <!-- Sample box elements for demonstration -->
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+
+    <!-- Sample paragraph elements for demonstration
+    <p>This is a paragraph.</p>
+    <p>This is another paragraph.</p> -->
+    <button class="muuse" onclick="removeUnderline()">5. Remove Link Underline</button>
+    <div id="output87"></div>
+
+    <!-- Sample box and paragraph elements -->
+    
+    <!-- Link example for button 5 -->
+    <a href="#" id="myLink">Click here</a>
+    <!-- <button class="muuse" onclick="updateParagraphText()">6. Update Paragraph Text</button>
+    <div id="output88"></div> -->
+    <button class="muuse" onclick="createNewElement()">7. Create New Element</button>
+    <div id="output89"></div>
+    <button class="muuse" onclick="replaceElement()">8. Replace Element</button>
+    <div id="output90"></div>
+    
+
+    </div>
+    </section>
+    
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        &copy;this project belongs to Mohamed Abdi
+    </footer>
+
+    <script src="../JS/main.js"></script>
+</body>
+</html>
